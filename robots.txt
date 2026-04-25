@@ -1,0 +1,29 @@
+# Robots.txt para Programación Desde Cero
+# https://programaciondesdecero.com
+
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://programaciondesdecero.com/sitemap.xml
+
+# Reglas específicas
+User-agent: Googlebot
+Allow: /
+Allow: /pages/
+Disallow: /js/
+Disallow: /css/
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+# Archivos no indexables
+Disallow: /js/
+Disallow: /css/
+
+# Evitar indexing de páginas de error o internas
+Disallow: /*.js$
+Disallow: /*.css$

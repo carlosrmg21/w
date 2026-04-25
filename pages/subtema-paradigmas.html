@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Los paradigmas de programación son los diferentes enfoques para estructurar y organizar código. Aprende sobre programación estructurada, orientada a objetos y modular.">
+    <meta name="keywords"
+        content="paradigmas programación, programación orientada objetos, programación estructurada, paradigma modular">
+    <meta name="robots" content="index, follow">
+
+    <title>Paradigmas de Programación | Programación Desde Cero</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo"><span class="logo-icon">P</span><span>Programación Desde
+                    Cero</span></a>
+            <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="temas.html" class="nav-link active">Temas</a></li>
+                    <li><button class="theme-toggle">🌙</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-page">
+        <div class="container">
+            <nav class="breadcrumb"><a href="../index.html">Inicio</a><span class="breadcrumb-separator">›</span><a
+                    href="temas.html">Temas</a><span class="breadcrumb-separator">›</span><a
+                    href="subtemas.html">UD1</a><span class="breadcrumb-separator">›</span><span>Paradigmas</span></nav>
+
+            <header class="content-header">
+                <h1 class="content-title">Paradigmas de Programación</h1>
+                <div class="content-meta"><span>📚 Subtema 10 de 12</span><span>⏱️ 15 min</span></div>
+            </header>
+
+            <div class="ad-container">
+                <div class="ad-label">Publicidad</div>
+                <div class="ad-placeholder">Espacio (728x90)</div>
+            </div>
+
+            <div class="content-body">
+                <section class="content-section">
+                    <h2>¿Qué es un Paradigma?</h2>
+                    <p>Un <strong>paradigma de programación</strong> es un estilo o enfoque para escribir código. Cada
+                        paradigma tiene sus propias reglas y formas de pensar sobre cómo resolver problemas.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Principales Paradigmas</h2>
+
+                    <h3>1. Programación Estructurada</h3>
+                    <p>El código se organiza en estructuras secuenciales, condicionales y repetitivas.</p>
+                    <div class="code-block">
+                        <pre><code># Ejemplo en Python
+if edad >= 18:
+    print("Mayor de edad")
+else:
+    print("Menor de edad")</code></pre>
+                    </div>
+
+                    <h3>2. Programación Orientada a Objetos (POO)</h3>
+                    <p>Todo se modela como objetos con propiedades y métodos.</p>
+                    <div class="code-block">
+                        <pre><code># Ejemplo en Python
+class Persona:
+    def __init__(self, nombre, edad):
+        self.nombre = nombre
+        self.edad = edad
+    
+    def saludar(self):
+        return f"Hola, soy {self.nombre}"
+
+persona = Persona("Carlos", 25)
+print(persona.saludar())</code></pre>
+                    </div>
+
+                    <h3>3. Programación Modular</h3>
+                    <p>El programa se divide en módulos o funciones independientes.</p>
+                    <div class="code-block">
+                        <pre><code># Módulos/Funciones
+def calcular_area(base, altura):
+    return base * altura
+
+def calcular_perimetro(lado):
+    return lado * 4
+
+# Uso independiente
+area = calcular_area(5, 3)
+perimetro = calcular_perimetro(10)</code></pre>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Otros Paradigmas</h2>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>⚡ Funcional</h3>
+                            <p>Todo son funciones. Sin estados mutables.</p>
+                        </div>
+                        <div class="card">
+                            <h3>🔬 Lógica</h3>
+                            <p>Basado en reglas y hechos. Ej: Prolog</p>
+                        </div>
+                    </div>
+                </section>
+
+                <div class="info-box">
+                    <div class="info-box-title">💡 Consejo</div>
+                    <p>La mayoría de lenguajes modernos son <strong>multiparadigma</strong>, permitiéndote usar
+                        diferentes enfoques según necesites.</p>
+                </div>
+            </div>
+
+            <div class="ad-container">
+                <div class="ad-label">Publicidad</div>
+                <div class="ad-placeholder">Espacio (300x250)</div>
+            </div>
+
+            <div
+                style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
+                <a href="subtema-compilador-interprete.html" class="btn btn-secondary">← Anterior</a>
+                <a href="subtema-caracteristicas-programa.html" class="btn btn-primary">Siguiente: Características →</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Programación Desde Cero</h4>
+                    <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Tu punto de partida.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="temas.html">Temas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="politica-privacidad.html">Privacidad</a></li>
+                        <li><a href="politica-cookies.html">Cookies</a></li>
+                        <li><a href="aviso-legal.html">Aviso Legal</a></li>
+                        <li><a href="terminos-condiciones.html">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Programación Desde Cero.</p>
+                <div class="footer-legal"><a href="politica-privacidad.html">Privacidad</a><a
+                        href="politica-cookies.html">Cookies</a><a href="aviso-legal.html">Aviso Legal</a><a
+                        href="terminos-condiciones.html">Términos</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <p>🍪 Utilizamos cookies.</p>
+            </div>
+            <div class="cookie-buttons"><button class="cookie-btn cookie-btn-decline">Rechazar</button><button
+                    class="cookie-btn cookie-btn-accept">Aceptar</button></div>
+        </div>
+    </div>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>
