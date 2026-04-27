@@ -56,73 +56,315 @@
 
             <div class="content-body">
                 <section class="content-section">
-                    <h2>¿Qué es un IDE?</h2>
-                    <p>Un <strong>IDE</strong> (Integrated Development Environment) o Entorno de Desarrollo Integrado es
-                        un software que proporciona todas las herramientas necesarias para programar en un solo lugar.
+                    <h2>Introducción</h2>
+                    <p>
+                        Cuando empiezas a programar, una de las primeras herramientas que necesitas conocer es el IDE.
+                        Aunque puedes escribir código en un simple editor de texto, los IDEs hacen el proceso mucho
+                        más rápido, cómodo y profesional.
+                    </p>
+                    <p>
+                        Si te preguntas qué es un IDE en programación y para qué sirve, aquí encontrarás una guía
+                        completa, con ejemplos reales y explicaciones claras para principiantes.
                     </p>
                 </section>
 
                 <section class="content-section">
-                    <h2>Características Principales</h2>
+                    <h2>¿Qué es un IDE?</h2>
+                    <p>
+                        Un <strong>IDE</strong> (Integrated Development Environment) o Entorno de Desarrollo Integrado
+                        es un programa que reúne todas las herramientas necesarias para desarrollar software en un solo
+                        lugar.
+                    </p>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Ditelo así</div>
+                        <p>Es una aplicación que te permite escribir, ejecutar y depurar código de manera eficiente.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Para qué sirve un IDE en programación?</h2>
+                    <p>Un IDE facilita enormemente el trabajo del programador. Entre sus principales funciones están:
+                    </p>
+                    <ul>
+                        <li>✍️ <strong>Escribir código</strong></li>
+                        <li>▶️ <strong>Ejecutar programas</strong></li>
+                        <li>🐞 <strong>Detectar errores</strong></li>
+                        <li>🔍 <strong>Depurar (debugging)</strong></li>
+                        <li>📂 <strong>Organizar proyectos</strong></li>
+                    </ul>
+                    <p>👉 En resumen, un IDE te ayuda a programar mejor y más rápido.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Componentes principales de un IDE</h2>
+                    <p>Un IDE no es solo un editor de texto. Incluye varias herramientas clave:</p>
+
+                    <h3>🧩 1. Editor de código</h3>
+                    <p>Es donde escribes el programa.</p>
+                    <p>👉 Suele tener:</p>
+                    <ul>
+                        <li>Coloreado de sintaxis</li>
+                        <li>Autocompletado</li>
+                        <li>Detección de errores</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">⚙️ 2. Compilador o intérprete</h3>
+                    <p>Permite ejecutar el código.</p>
+                    <p>👉 Dependiendo del lenguaje:</p>
+                    <ul>
+                        <li><strong>Compilador</strong> → traduce todo el programa</li>
+                        <li><strong>Intérprete</strong> → ejecuta línea por línea</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🐞 3. Depurador (debugger)</h3>
+                    <p>Sirve para encontrar errores en el programa.</p>
+                    <p>👉 Permite:</p>
+                    <ul>
+                        <li>Ejecutar paso a paso</li>
+                        <li>Ver valores de variables</li>
+                        <li>Detectar fallos</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">📁 4. Gestor de proyectos</h3>
+                    <p>Organiza archivos, carpetas y recursos del programa.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>💻 Ejemplo sin IDE vs con IDE</h2>
                     <div class="card-grid">
                         <div class="card">
-                            <h3>✏️ Editor de código</h3>
-                            <p>Resalta sintaxis, autocompletado, detección de errores</p>
+                            <h3>❌ Sin IDE</h3>
+                            <p>Tendrías que:</p>
+                            <ul>
+                                <li>Escribir código en un bloc de notas</li>
+                                <li>Guardarlo manualmente</li>
+                                <li>Ejecutarlo desde consola</li>
+                                <li>Buscar errores sin ayuda</li>
+                            </ul>
                         </div>
                         <div class="card">
-                            <h3>🐛 Depurador</h3>
-                            <p>Ejecuta paso a paso, examina variables</p>
-                        </div>
-                        <div class="card">
-                            <h3>⚙️ Compilador/Intérprete</h3>
-                            <p>Ejecuta y compila el código</p>
-                        </div>
-                        <div class="card">
-                            <h3>📁 Gestor de archivos</h3>
-                            <p>Navega por tu proyecto fácilmente</p>
+                            <h3>✅ Con IDE</h3>
+                            <p>Todo se hace en un mismo entorno:</p>
+                            <ul>
+                                <li>Escribes código</li>
+                                <li>Pulsas un botón para ejecutar</li>
+                                <li>Ves errores automáticamente</li>
+                            </ul>
+                            <p>👉 Mucho más eficiente.</p>
                         </div>
                     </div>
                 </section>
 
                 <section class="content-section">
-                    <h2>IDEs Recomendados para Principiantes</h2>
+                    <h2>💻 Ejemplo de código en un IDE (Java)</h2>
                     <div class="code-block">
-                        <pre><code>🎯 VISUAL STUDIO CODE (Recomendado)
-   - Gratis y open source
-   - Funciona en Windows, Mac y Linux
-   - Extensiones para todos los lenguajes
-   - Muy popular en la industria
+                        <pre><code>public class HolaIDE {
+    public static void main(String[] args) {
+        System.out.println("Hola desde un IDE");
+    }
+}</code></pre>
+                    </div>
+                    <p>👉 En un IDE, mientras escribes:</p>
+                    <ul>
+                        <li>Se colorea el código</li>
+                        <li>Se detectan errores</li>
+                        <li>Se sugieren mejoras</li>
+                    </ul>
+                </section>
 
-🎯 PYCHARM (Para Python)
-   - Excelente para Python
-   - Versión Community gratuita
-   - Muchas funcionalidades integradas
+                <section class="content-section">
+                    <h2>Principales IDEs en programación</h2>
+                    <p>Aquí tienes algunos de los IDEs más utilizados:</p>
 
-🎯 SUBLIME TEXT
-   - Ligero y rápido
-   - Muy customizable
-   - Buena opción para proyectos pequeños</code></pre>
+                    <h3>🟢 IntelliJ IDEA</h3>
+                    <p>Muy potente para Java.</p>
+                    <p>👉 Características:</p>
+                    <ul>
+                        <li>Autocompletado inteligente</li>
+                        <li>Herramientas avanzadas</li>
+                        <li>Muy usado profesionalmente</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🔵 Eclipse</h3>
+                    <p>Clásico en enseñanza y proyectos grandes.</p>
+                    <p>👉 Ventajas:</p>
+                    <ul>
+                        <li>Gratuito</li>
+                        <li>Muy completo</li>
+                        <li>Compatible con muchos lenguajes</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🟣 Visual Studio Code</h3>
+                    <p>Aunque técnicamente es un editor avanzado, funciona como IDE con extensiones.</p>
+                    <p>👉 Muy popular por:</p>
+                    <ul>
+                        <li>Ligero</li>
+                        <li>Personalizable</li>
+                        <li>Compatible con muchos lenguajes</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🟡 NetBeans</h3>
+                    <p>Muy usado en entornos educativos.</p>
+                    <p>👉 Ideal para aprender Java.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Qué IDE es mejor para principiantes?</h2>
+                    <p>Si estás empezando:</p>
+                    <ul>
+                        <li>👉 <strong>Visual Studio Code</strong> → fácil y ligero</li>
+                        <li>👉 <strong>NetBeans</strong> → muy intuitivo para Java</li>
+                        <li>👉 <strong>Eclipse</strong> → completo pero más complejo</li>
+                    </ul>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Mi recomendación</div>
+                        <p>Empieza con uno sencillo y luego evoluciona.</p>
                     </div>
                 </section>
 
-                <div class="info-box">
-                    <div class="info-box-title">💡 Consejo</div>
-                    <p>Para empezar, usa <strong>Visual Studio Code</strong>. Es gratuito, tiene mucha documentación y
-                        muchas extensiones.</p>
+                <section class="content-section">
+                    <h2>Ventajas de usar un IDE</h2>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>🚀 Mayor productividad</h3>
+                        </div>
+                        <div class="card">
+                            <h3>🧠 Menos errores</h3>
+                        </div>
+                        <div class="card">
+                            <h3>🔍 Mejor comprensión del código</h3>
+                        </div>
+                        <div class="card">
+                            <h3>⚙️ Herramientas integradas</h3>
+                        </div>
+                        <div class="card">
+                            <h3>📈 Mejora como programador</h3>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Desventajas de un IDE</h2>
+                    <ul>
+                        <li>Puede consumir muchos recursos</li>
+                        <li>Puede ser complejo al principio</li>
+                        <li>Dependencia excesiva (no entender lo básico)</li>
+                    </ul>
+                    <div class="info-box warning">
+                        <div class="info-box-title">⚠️ Nota</div>
+                        <p>Es importante aprender también qué ocurre "por detrás".</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Ejemplo práctico: detección de errores</h2>
+                    <p>Supongamos este código:</p>
+                    <div class="code-block">
+                        <pre><code>System.out.println("Hola mundo")</code></pre>
+                    </div>
+                    <p>👉 Falta el ;</p>
+                    <p>En un IDE:</p>
+                    <ul>
+                        <li>Se marca el error automáticamente</li>
+                        <li>Te sugiere la corrección</li>
+                    </ul>
+                    <p>👉 Esto ahorra muchísimo tiempo.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>IDE vs Editor de código</h2>
+                    <p>Este punto es clave para SEO:</p>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>IDE</h3>
+                            <ul>
+                                <li>Completo</li>
+                                <li>Incluye compilador</li>
+                                <li>Depuración integrada</li>
+                                <li>Más pesado</li>
+                            </ul>
+                        </div>
+                        <div class="card">
+                            <h3>Editor de código</h3>
+                            <ul>
+                                <li>Básico</li>
+                                <li>No siempre</li>
+                                <li>Limitada</li>
+                                <li>Más ligero</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p>👉 Ejemplo:</p>
+                    <ul>
+                        <li>IDE → IntelliJ</li>
+                        <li>Editor → VS Code (aunque puede ser híbrido)</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Cómo elegir un IDE?</h2>
+                    <p>Depende de varios factores:</p>
+                    <ul>
+                        <li>Lenguaje de programación</li>
+                        <li>Nivel de experiencia</li>
+                        <li>Tipo de proyecto</li>
+                        <li>Potencia del ordenador</li>
+                    </ul>
+                    <p>👉 No existe un IDE perfecto, sino el más adecuado para ti.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Errores comunes al usar un IDE</h2>
+                    <div class="info-box warning">
+                        <ul>
+                            <li>❌ No configurar correctamente el entorno</li>
+                            <li>❌ Depender demasiado del autocompletado</li>
+                            <li>❌ No entender los errores</li>
+                            <li>❌ No aprender comandos básicos</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+                    <h3>¿Qué significa IDE en programación?</h3>
+                    <p>Integrated Development Environment (Entorno de Desarrollo Integrado).</p>
+
+                    <h3>¿Es obligatorio usar un IDE?</h3>
+                    <p>No, pero es altamente recomendable.</p>
+
+                    <h3>¿Cuál es el mejor IDE para Java?</h3>
+                    <p>IntelliJ IDEA, Eclipse y NetBeans son los más usados.</p>
+
+                    <h3>¿Un IDE programa por ti?</h3>
+                    <p>No. Solo te ayuda a escribir y organizar el código.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Conclusión</h2>
+                    <p>
+                        Los IDEs son herramientas fundamentales en programación. Facilitan el desarrollo, reducen
+                        errores y mejoran la productividad.
+                    </p>
+                    <p>
+                        Aprender a usar un buen IDE desde el principio te permitirá avanzar mucho más rápido y
+                        trabajar de forma más profesional.
+                    </p>
+                </section>
+
+                <div class="ad-container">
+                    <div class="ad-label">Publicidad</div>
+                    <div class="ad-placeholder">Espacio (300x250)</div>
+                </div>
+
+                <div
+                    style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
+                    <a href="subtema-fases-programa.html" class="btn btn-secondary">← Anterior</a>
+                    <a href="subtema-clasificacion-lenguajes.html" class="btn btn-primary">Siguiente: Clasificaciones
+                        →</a>
                 </div>
             </div>
-
-            <div class="ad-container">
-                <div class="ad-label">Publicidad</div>
-                <div class="ad-placeholder">Espacio (300x250)</div>
-            </div>
-
-            <div
-                style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
-                <a href="subtema-fases-programa.html" class="btn btn-secondary">← Anterior</a>
-                <a href="subtema-clasificacion-lenguajes.html" class="btn btn-primary">Siguiente: Clasificaciones →</a>
-            </div>
-        </div>
     </main>
 
     <footer class="footer">

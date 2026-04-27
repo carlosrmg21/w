@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Clasificación de lenguajes según su paradigma: estructurado, orientado a objetos, funcional. Ejemplos.">
+    <meta name="keywords"
+        content="paradigmas programación, programación orientada a objetos, programación funcional, lenguajes paradigmas">
+    <meta name="robots" content="index, follow">
+
+    <title>Clasificación por Paradigma | Programación Desde Cero</title>
+
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container">
+            <a href="../index.html" class="logo"><span class="logo-icon">P</span><span>Programación Desde
+                    Cero</span></a>
+            <button class="nav-toggle" aria-label="Menú"><span></span><span></span><span></span></button>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="../index.html" class="nav-link">Inicio</a></li>
+                    <li><a href="temas.html" class="nav-link active">Temas</a></li>
+                    <li><button class="theme-toggle">🌙</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="content-page">
+        <div class="container">
+            <nav class="breadcrumb"><a href="../index.html">Inicio</a><span class="breadcrumb-separator">›</span><a
+                    href="temas.html">Temas</a><span class="breadcrumb-separator">›</span><a
+                    href="subtemas.html">UD1</a><span class="breadcrumb-separator">›</span><a
+                    href="subtema-clasificacion-lenguajes.html">Clasificaciones</a><span
+                    class="breadcrumb-separator">›</span><span>Por Paradigma</span></nav>
+
+            <header class="content-header">
+                <h1 class="content-title">Clasificación por Paradigma</h1>
+                <div class="content-meta"><span>📚 Subtema</span><span>⏱️ 15 min</span></div>
+            </header>
+
+            <div class="ad-container">
+                <div class="ad-label">Publicidad</div>
+                <div class="ad-placeholder">Espacio (728x90)</div>
+            </div>
+
+            <div class="content-body">
+                <section class="content-section">
+                    <h2>Introducción</h2>
+                    <p>
+                        El <strong>paradigma</strong> de programación es el estilo o enfoque que sigue
+                        un lenguaje para resolver problemas. Cada paradigma tiene sus propias características,
+                        ventajas y desventajas.
+                    </p>
+                    <p>
+                        Entender los paradigmas te ayudará a elegir el enfoque correcto para cada proyecto.
+                    </p>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Qué es un paradigma de programación?</h2>
+                    <p>
+                        Un paradigma es una forma de pensar y estructurar la solución a un problema.
+                        Define cómo escribimos el código y cómo organizamos los datos.
+                    </p>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Ditelo así</div>
+                        <p>Es como el "estilo de arquitectura" que sigues para construir tu programa.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>1. Programación Estructurada</h2>
+                    <p>
+                        El código se organiza en estructuras secuenciales, condicionales y repetitivas.
+                    </p>
+
+                    <h3>📦 Características</h3>
+                    <ul>
+                        <li>Uso de funciones y procedimientos</li>
+                        <li>Flujo de ejecución lineal</li>
+                        <li>Estructuras de control (if, for, while)</li>
+                        <li>No usa objetos</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🟢 Ejemplos de lenguajes</h3>
+                    <p>C, Pascal, Basic</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">💻 Ejemplo en C</h3>
+                    <div class="code-block">
+                        <pre><code>int main() {
+    int numero = 5;
+    
+    if (numero > 0) {
+        printf("Positivo");
+    } else {
+        printf("Negativo");
+    }
+    
+    return 0;
+}</code></pre>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>2. Programación Orientada a Objetos (POO)</h2>
+                    <p>
+                        Todo se modela como objetos que tienen propiedades y métodos.
+                    </p>
+
+                    <h3>🎯 Principios fundamentales</h3>
+                    <ul>
+                        <li><strong>Encapsulación</strong> → Ocultar detalles internos</li>
+                        <li><strong>Herencia</strong> → Reutilizar código entre clases</li>
+                        <li><strong>Polimorfismo</strong> → Un mismo método behave differently</li>
+                        <li><strong>Abstracción</strong> → Simplificar complejidad</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🟢 Ejemplos de lenguajes</h3>
+                    <p>Java, Python, C++, C#</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">💻 Ejemplo en Java</h3>
+                    <div class="code-block">
+                        <pre><code>class Perro {
+    String nombre;
+    
+    public void ladrar() {
+        System.out.println("Guau!");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Perro miPerro = new Perro();
+        miPerro.nombre = "Fido";
+        miPerro.ladrar();
+    }
+}</code></pre>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>3. Programación Funcional</h2>
+                    <p>
+                        El código se estructura mediante funciones que transforman datos.
+                    </p>
+
+                    <h3>⚡ Características</h3>
+                    <ul>
+                        <li>Funciones como unidades principales</li>
+                        <li>Inmutabilidad (no modificar datos)</li>
+                        <li>Funciones puras (sin efectos secundarios)</li>
+                        <li>Composición de funciones</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🟢 Ejemplos de lenguajes</h3>
+                    <p>Haskell, Lisp, Scala, JavaScript (parcialmente)</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">💻 Ejemplo en JavaScript</h3>
+                    <div class="code-block">
+                        <pre><code>// Función pura
+const sumar = (a, b) => a + b;
+
+// Composición de funciones
+const multiplicarPor2 = x => x * 2;
+const sumar10 = x => x + 10;
+
+const proceso = x => multiplicarPor2(sumar10(x));
+console.log(proceso(5)); // 30</code></pre>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>4. Otros Paradigmas</h2>
+
+                    <h3>🧩 Programación Lógica</h3>
+                    <p>Basada en reglas y hechos. Ej: Prolog</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">📝 Programación Declarativa</h3>
+                    <p>Describe qué quieres, no cómo hacerlo. Ej: SQL, HTML</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">⚡ Programación Reactiva</h3>
+                    <p>manejo de flujos de datos asíncronos. Ej: RxJS</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Lenguajes Multiparadigma</h2>
+                    <p>
+                        Muchos lenguajes modernos soportan múltiples paradigmas:
+                    </p>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>Python</h3>
+                            <p>Estructurado + OOP + Funcional</p>
+                        </div>
+                        <div class="card">
+                            <h3>JavaScript</h3>
+                            <p>Estructurado + OOP + Funcional</p>
+                        </div>
+                        <div class="card">
+                            <h3>C#</h3>
+                            <p>Estructurado + OOP + Funcional</p>
+                        </div>
+                        <div class="card">
+                            <h3>Scala</h3>
+                            <p>OOP + Funcional</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Comparación de Paradigmas</h2>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>📦 Estructurado</h3>
+                            <p>Simple y directo</p>
+                            <p>Bueno para scripts</p>
+                        </div>
+                        <div class="card">
+                            <h3>🎯 Orientado a Objetos</h3>
+                            <p>Modela el mundo real</p>
+                            <p>Bueno para grandes proyectos</p>
+                        </div>
+                        <div class="card">
+                            <h3>⚡ Funcional</h3>
+                            <p>Sin efectos secundarios</p>
+                            <p>Bueno para datos</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Cuál elegir?</h2>
+                    <p>Depende del problema:</p>
+                    <ul>
+                        <li>👉 <strong>Estructurado</strong> → Scripts simples, automatización</li>
+                        <li>👉 <strong>OOP</strong> → Aplicaciones grandes, empresas</li>
+                        <li>👉 <strong>Funcional</strong> → Procesamiento de datos, matemáticas</li>
+                    </ul>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Consejo</div>
+                        <p>Es importante entender todos los paradigmas para ser un programador completo.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Errores comunes</h2>
+                    <div class="info-box warning">
+                        <ul>
+                            <li>❌ Pensar que un paradigma es "mejor" que otro</li>
+                            <li>❌ No entender cuándo usar cada uno</li>
+                            <li>❌ Mezclar paradigmas sin entender las consecuencias</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+                    <h3>¿Qué es un paradigma en programación?</h3>
+                    <p>Es el estilo o enfoque que sigue un lenguaje para resolver problemas.</p>
+
+                    <h3>¿Python es multiparadigma?</h3>
+                    <p>Sí, soporta estructurado, OOP y funcional.</p>
+
+                    <h3>¿Cuál es el paradigma más usado?</h3>
+                    <p>La programación orientada a objetos es la más común en la industria.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Conclusión</h2>
+                    <p>
+                        Los paradigmas de programación son fundamentales para entender cómo abordar
+                        diferentes problemas. Un buen programador debe conocer múltiples paradigmas
+                        para elegir la mejor herramienta para cada situación.
+                    </p>
+                </section>
+            </div>
+
+            <div class="ad-container">
+                <div class="ad-label">Publicidad</div>
+                <div class="ad-placeholder">Espacio (300x250)</div>
+            </div>
+
+            <div
+                style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
+                <a href="subtema-clasificacion-compilacion.html" class="btn btn-secondary">← Anterior</a>
+                <a href="subtema-clasificacion-lenguajes.html" class="btn btn-primary">← Volver a Clasificaciones</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Programación Desde Cero</h4>
+                    <p style="color: var(--color-text-light); font-size: var(--font-size-sm);">Tu punto de partida.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="temas.html">Temas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="politica-privacidad.html">Privacidad</a></li>
+                        <li><a href="politica-cookies.html">Cookies</a></li>
+                        <li><a href="aviso-legal.html">Aviso Legal</a></li>
+                        <li><a href="terminos-condiciones.html">Términos</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2026 Programación Desde Cero.</p>
+                <div class="footer-legal"><a href="politica-privacidad.html">Privacidad</a><a
+                        href="politica-cookies.html">Cookies</a><a href="aviso-legal.html">Aviso Legal</a><a
+                        href="terminos-condiciones.html">Términos</a></div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

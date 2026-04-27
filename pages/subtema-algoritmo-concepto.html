@@ -69,115 +69,281 @@
 
             <div class="content-body">
                 <section class="content-section">
-                    <h2>¿Qué es un Algoritmo?</h2>
+                    <h2>Introducción</h2>
                     <p>
-                        Un <strong>algoritmo</strong> es una secuencia de pasos ordenados que permiten
-                        resolver un problema específico. Es como una receta de cocina: tienes una serie
-                        de instrucciones que, seguidas en orden, producen un resultado determinado.
+                        Cuando empiezas a estudiar programación, uno de los términos más importantes que aparece
+                        constantemente es el de algoritmo. Entender bien este concepto es clave, ya que antes de
+                        escribir cualquier línea de código necesitas saber cómo resolver el problema paso a paso.
                     </p>
                     <p>
-                        En programación, un algoritmo es la <strong>lógica</strong> que resuelve un problema,
-                        independientemente del lenguaje que se use para implementarlo.
+                        Si te preguntas qué es un algoritmo en programación de forma fácil, aquí encontrarás una
+                        explicación completa, con ejemplos reales, código y aplicaciones prácticas que te
+                        ayudará a dominar este concepto desde cero.
                     </p>
                 </section>
 
                 <section class="content-section">
-                    <h2>Características de un Algoritmo</h2>
+                    <h2>¿Qué es un algoritmo?</h2>
+                    <p>
+                        Un <strong>algoritmo</strong> es un conjunto ordenado, finito y preciso de pasos que se
+                        siguen para resolver un problema o realizar una tarea.
+                    </p>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Ditelo así</div>
+                        <p>Es una serie de instrucciones que indican cómo llegar desde un punto inicial hasta una
+                            solución.</p>
+                    </div>
+                    <p>
+                        Un algoritmo no depende de ningún lenguaje de programación, es decir, puedes escribirlo
+                        en papel, en pseudocódigo o directamente en código.
+                    </p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Ejemplo de algoritmo en la vida cotidiana</h2>
+                    <p>Para entenderlo mejor, piensa en algo sencillo:</p>
+                    <p><strong>👉 Encender un ordenador</strong></p>
+                    <ol>
+                        <li>Pulsar el botón de encendido</li>
+                        <li>Esperar a que el sistema arranque</li>
+                        <li>Introducir la contraseña</li>
+                        <li>Acceder al escritorio</li>
+                    </ol>
+                    <p>Esto es un algoritmo porque:</p>
+                    <ul>
+                        <li>Tiene un objetivo (encender el ordenador)</li>
+                        <li>Sigue pasos ordenados</li>
+                        <li>Tiene un inicio y un final</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Por qué son importantes los algoritmos en programación?</h2>
+                    <p>Si te preguntas para qué sirve un algoritmo en programación, la respuesta es clara:</p>
+                    <p>Los algoritmos permiten:</p>
                     <div class="card-grid" style="margin-top: var(--spacing-lg);">
                         <div class="card">
-                            <h3>🎯 Preciso</h3>
-                            <p>Cada paso debe estar bien definido sin ambigüedad</p>
+                            <h3>🧠 Pensar de forma lógica</h3>
                         </div>
                         <div class="card">
-                            <h3>📊 Finito</h3>
-                            <p>Debe tener un número determinado de pasos</p>
+                            <h3>📉 Reducir errores antes de programar</h3>
                         </div>
                         <div class="card">
-                            <h3>✅ Efectivo</h3>
-                            <p>Debe resolver el problema para el que fue diseñado</p>
+                            <h3>⚙️ Diseñar soluciones eficientes</h3>
+                        </div>
+                        <div class="card">
+                            <h3>🔄 Reutilizar soluciones</h3>
                         </div>
                     </div>
+                    <div class="info-box" style="margin-top: var(--spacing-lg);">
+                        <div class="info-box-title">💡 Consejo</div>
+                        <p>Un buen programador no es el que más código escribe, sino el que mejor piensa los algoritmos.
+                        </p>
+                    </div>
                 </section>
 
                 <section class="content-section">
-                    <h2>Ejemplo Práctico: Sumar dos números</h2>
-                    <p>Veamos cómo representar un algoritmo:</p>
-
-                    <h3>Pseudocódigo</h3>
+                    <h2>Ejemplo de algoritmo en pseudocódigo</h2>
                     <div class="code-block">
-                        <pre><code>INICIO
-    // Declarar variables
-    ENTERO a, b, suma
-    
-    // Pedir al usuario los números
-    ESCRIBIR "Ingrese el primer número: "
-    LEER a
-    
-    ESCRIBIR "Ingrese el segundo número: "
-    LEER b
-    
-    // Realizar la suma
-    suma = a + b
-    
-    // Mostrar el resultado
-    ESCRIBIR "El resultado es: ", suma
-FIN</code></pre>
+                        <pre><code>Inicio
+  Escribir "Introduce un número"
+  Leer numero
+  
+  Si numero > 0 Entonces
+     Escribir "El número es positivo"
+  Sino
+     Escribir "El número es negativo o cero"
+  FinSi
+Fin</code></pre>
                     </div>
-
-                    <h3>Diagrama de Flujo (texto)</h3>
-                    <div class="code-block">
-                        <pre><code>┌─────────────────┐
-│   INICIO        │
-└────────┬────────┘
-         ▼
-┌─────────────────┐
-│  Leer número A  │
-└────────┬────────┘
-         ▼
-┌─────────────────┐
-│  Leer número B  │
-└────────┬────────┘
-         ▼
-┌─────────────────┐
-│  suma = A + B   │
-└────────┬────────┘
-         ▼
-┌─────────────────┐
-│  Mostrar suma   │
-└────────┬────────┘
-         ▼
-┌─────────────────┐
-│     FIN         │
-└─────────────────┘</code></pre>
-                    </div>
-                </section>
-
-                <div class="info-box">
-                    <div class="info-box-title">💡 Consejo</div>
-                    <p>Antes de escribir código, siempre diseña el algoritmo primero.
-                        Puedes usar pseudocódigo o diagramas de flujo. Esto te ahorrará muchos errores.</p>
-                </div>
-
-                <section class="content-section">
-                    <h2>Error Común</h2>
-                    <div class="info-box warning">
-                        <div class="info-box-title">⚠️ Error Frecuente</div>
-                        <p>Many beginners jump straight to writing code without planning the algorithm first.</p>
-                        <p><strong>Solución:</strong> Always design your algorithm on paper before coding.
-                            Ask yourself: "What are the exact steps to solve this?"</p>
-                    </div>
-                </section>
-
-                <section class="content-section">
-                    <h2>Buenas Prácticas</h2>
+                    <p>👉 Este algoritmo:</p>
                     <ul>
-                        <li><strong>📝 Define el problema</strong> — Antes de resolver, entiende qué necesitas resolver
-                        </li>
-                        <li><strong>🔢 Usa variables descriptivas</strong> — Nombra tus variables según su propósito
-                        </li>
-                        <li><strong>📋 Divide en pasos</strong> — Un algoritmo complejo se divide en subproblemas</li>
-                        <li><strong>✅ Verifica tu algoritmo</strong> — Pruébalo con casos de prueba</li>
+                        <li>Pide un número</li>
+                        <li>Evalúa una condición</li>
+                        <li>Muestra un resultado según el caso</li>
                     </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>Ejemplo en Java (implementación real)</h2>
+                    <div class="code-block">
+                        <pre><code>import java.util.Scanner;
+
+public class AlgoritmoCondicional {
+   public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+
+       System.out.print("Introduce un número: ");
+       int numero = sc.nextInt();
+
+       if (numero > 0) {
+           System.out.println("El número es positivo");
+       } else {
+           System.out.println("El número es negativo o cero");
+       }
+   }
+}</code></pre>
+                    </div>
+                    <h3>Explicación del código</h3>
+                    <ul>
+                        <li>Se utiliza Scanner para leer datos</li>
+                        <li>Se almacena el valor en una variable</li>
+                        <li>Se usa una estructura condicional (if-else)</li>
+                        <li>Se muestra un resultado</li>
+                    </ul>
+                    <p>👉 Aquí ves claramente cómo un algoritmo se convierte en un programa.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Características de un algoritmo</h2>
+                    <p>Para que un algoritmo sea correcto, debe cumplir ciertas propiedades fundamentales:</p>
+                    <ol>
+                        <li><strong>Finito</strong> — Debe terminar en un número limitado de pasos.</li>
+                        <li><strong>Preciso</strong> — Cada instrucción debe estar claramente definida.</li>
+                        <li><strong>Ordenado</strong> — Los pasos deben seguir una secuencia lógica.</li>
+                        <li><strong>Determinista</strong> — Siempre produce el mismo resultado con los mismos datos.
+                        </li>
+                        <li><strong>Eficiente</strong> — Debe resolver el problema usando el menor número de recursos
+                            posible.</li>
+                    </ol>
+                    <div class="info-box warning">
+                        <div class="info-box-title">⚠️ Nota</div>
+                        <p>Esta última característica es clave en programación avanzada.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Tipos de algoritmos en programación</h2>
+
+                    <h3>🔹 Algoritmos secuenciales</h3>
+                    <p>Se ejecutan paso a paso sin tomar decisiones.</p>
+                    <div class="code-block">
+                        <pre><code>int a = 5;
+int b = 3;
+int suma = a + b;
+System.out.println(suma);</code></pre>
+                    </div>
+                    <p>👉 No hay condiciones ni repeticiones.</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🔹 Algoritmos condicionales</h3>
+                    <p>Permiten tomar decisiones.</p>
+                    <div class="code-block">
+                        <pre><code>if (edad >= 18) {
+   System.out.println("Eres mayor de edad");
+}</code></pre>
+                    </div>
+                    <p>👉 Se ejecuta una acción dependiendo de una condición.</p>
+
+                    <h3 style="margin-top: var(--spacing-xl);">🔹 Algoritmos repetitivos (bucles)</h3>
+                    <p>Repiten acciones varias veces.</p>
+                    <div class="code-block">
+                        <pre><code>for (int i = 1; i <= 5; i++) {
+   System.out.println("Número: " + i);
+}</code></pre>
+                    </div>
+                    <p>👉 Muy utilizados en programación real.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Diferencia entre algoritmo y programa</h2>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>Algoritmo</h3>
+                            <p>Es la idea</p>
+                            <p>Independiente del lenguaje</p>
+                            <p>Puede escribirse en pseudocódigo</p>
+                            <p>No se ejecuta</p>
+                        </div>
+                        <div class="card">
+                            <h3>Programa</h3>
+                            <p>Es la implementación</p>
+                            <p>Depende del lenguaje</p>
+                            <p>Se escribe en código</p>
+                            <p>Sí se ejecuta</p>
+                        </div>
+                    </div>
+                    <p style="margin-top: var(--spacing-lg);">👉 Primero se diseña el algoritmo, luego se programa.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Fases para crear un buen algoritmo</h2>
+                    <ol>
+                        <li><strong>Definir el problema</strong> → ¿Qué queremos resolver?</li>
+                        <li><strong>Analizar los datos</strong> → ¿Qué información necesitamos?</li>
+                        <li><strong>Diseñar la solución</strong> → Pasos a seguir</li>
+                        <li><strong>Probar el algoritmo</strong> → Comprobar si funciona correctamente</li>
+                        <li><strong>Optimizar</strong> → Mejorar eficiencia</li>
+                    </ol>
+                </section>
+
+                <section class="content-section">
+                    <h2>Errores comunes al crear algoritmos</h2>
+                    <div class="info-box warning">
+                        <ul>
+                            <li>❌ No entender el problema</li>
+                            <li>❌ Saltarse pasos importantes</li>
+                            <li>❌ Crear soluciones demasiado complejas</li>
+                            <li>❌ No probar el algoritmo</li>
+                            <li>❌ No contemplar casos especiales</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Aplicaciones reales de los algoritmos</h2>
+                    <p>Los algoritmos están en todas partes:</p>
+                    <div class="card-grid">
+                        <div class="card">
+                            <h3>🔍 Motores de búsqueda</h3>
+                            <p>Google</p>
+                        </div>
+                        <div class="card">
+                            <h3>📱 Redes sociales</h3>
+                            <p>Algoritmos de recomendación</p>
+                        </div>
+                        <div class="card">
+                            <h3>🛒 Tiendas online</h3>
+                            <p>Recomendaciones de productos</p>
+                        </div>
+                        <div class="card">
+                            <h3>🚗 Sistemas de navegación</h3>
+                            <p>Rutas óptimas</p>
+                        </div>
+                        <div class="card">
+                            <h3>🧠 Inteligencia artificial</h3>
+                            <p>Machine learning</p>
+                        </div>
+                    </div>
+                    <p>👉 Cada acción que haces en internet está basada en algoritmos.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+                    <h3>¿Qué es un algoritmo en programación fácil de entender?</h3>
+                    <p>Es una serie de pasos ordenados para resolver un problema.</p>
+
+                    <h3>¿Se puede crear un algoritmo sin saber programar?</h3>
+                    <p>Sí, puedes hacerlo en pseudocódigo o incluso en lenguaje natural.</p>
+
+                    <h3>¿Todos los programas tienen algoritmos?</h3>
+                    <p>Sí, todo programa se basa en uno o varios algoritmos.</p>
+
+                    <h3>¿Qué diferencia hay entre algoritmo y pseudocódigo?</h3>
+                    <p>El algoritmo es la idea; el pseudocódigo es una forma de escribirlo.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Conclusión</h2>
+                    <p>
+                        El algoritmo es la base de toda la programación. Es el paso previo imprescindible
+                        antes de escribir código y la clave para resolver problemas de forma lógica y eficiente.
+                    </p>
+                    <p>
+                        Cuanto mejor domines los algoritmos, más fácil te resultará aprender cualquier
+                        lenguaje de programación y desarrollar software de calidad.
+                    </p>
+                </section>
                 </section>
             </div>
 

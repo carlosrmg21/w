@@ -64,92 +64,267 @@
 
             <div class="content-body">
                 <section class="content-section">
-                    <h2>El Ciclo de Vida del Software</h2>
-                    <p>Crear un programa no es solo escribir código. Es un proceso sistemático que sigue varias fases:
+                    <h2>Introducción</h2>
+                    <p>
+                        Cuando desarrollas un programa, no basta con escribir código sin un orden. Existe un
+                        proceso estructurado que permite pasar de una idea inicial a un software funcional y
+                        sin errores. Este proceso se conoce como fases para la puesta a punto de un programa.
+                    </p>
+                    <p>
+                        Si quieres aprender cómo se desarrolla un programa paso a paso, este tema es clave.
+                        Aquí verás todas las fases con ejemplos prácticos y código para entenderlo de forma clara.
                     </p>
                 </section>
 
                 <section class="content-section">
-                    <h2>Las 5 Fases Fundamentales</h2>
-                    <div class="card-grid" style="margin-top: var(--spacing-lg);">
+                    <h2>¿Qué es la puesta a punto de un programa?</h2>
+                    <p>
+                        La puesta a punto de un programa es el conjunto de etapas que se siguen para diseñar,
+                        desarrollar, probar y mejorar un programa informático.
+                    </p>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Ditelo así</div>
+                        <p>Es el proceso completo desde la idea hasta que el programa funciona correctamente.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Por qué es importante seguir estas fases?</h2>
+                    <p>Seguir un proceso estructurado permite:</p>
+                    <ul>
+                        <li>Evitar errores desde el inicio</li>
+                        <li>Ahorrar tiempo en el desarrollo</li>
+                        <li>Crear programas más eficientes</li>
+                        <li>Facilitar el mantenimiento del código</li>
+                    </ul>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Consejo</div>
+                        <p>Un buen programador no improvisa: sigue un método.</p>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <h2>Fases para desarrollar un programa</h2>
+                    <p>A continuación, veremos las fases más importantes que debes conocer.</p>
+
+                    <h3>1. Análisis del problema</h3>
+                    <p>En esta fase se define claramente qué problema se quiere resolver.</p>
+                    <p><strong>🔍 Preguntas clave:</strong></p>
+                    <ul>
+                        <li>¿Qué debe hacer el programa?</li>
+                        <li>¿Qué datos necesita?</li>
+                        <li>¿Qué resultados debe dar?</li>
+                    </ul>
+                    <div class="info-box warning">
+                        <div class="info-box-title">⚠️ Importante</div>
+                        <p>Sin un buen análisis, todo lo demás fallará.</p>
+                    </div>
+                    <p><strong>🧠 Ejemplo:</strong></p>
+                    <p>Queremos hacer un programa que calcule la media de dos números.</p>
+                    <ul>
+                        <li>Entrada: dos números</li>
+                        <li>Proceso: calcular la media</li>
+                        <li>Salida: resultado</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h3>2. Diseño del algoritmo</h3>
+                    <p>Aquí se crea la solución paso a paso antes de programar.</p>
+                    <p>👉 Se puede usar pseudocódigo o esquemas.</p>
+                    <div class="code-block">
+                        <pre><code>Inicio
+   Leer numero1
+   Leer numero2
+   media = (numero1 + numero2) / 2
+   Escribir media
+Fin</code></pre>
+                    </div>
+                    <p>👉 Este algoritmo describe exactamente qué hará el programa.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>3. Codificación (programación)</h3>
+                    <p>En esta fase se traduce el algoritmo a un lenguaje de programación.</p>
+                    <div class="code-block">
+                        <pre><code>import java.util.Scanner;
+
+public class Media {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Introduce el primer número: ");
+        int num1 = sc.nextInt();
+
+        System.out.print("Introduce el segundo número: ");
+        int num2 = sc.nextInt();
+
+        int media = (num1 + num2) / 2;
+
+        System.out.println("La media es: " + media);
+    }
+}</code></pre>
+                    </div>
+                    <p>👉 Aquí el algoritmo ya se convierte en un programa real.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>4. Compilación y ejecución</h3>
+                    <p>Una vez escrito el código, hay que traducirlo para que el ordenador lo entienda.</p>
+                    <p><strong>🔧 ¿Qué ocurre aquí?</strong></p>
+                    <ul>
+                        <li>El compilador traduce el código</li>
+                        <li>Se detectan errores de sintaxis</li>
+                        <li>Se genera un programa ejecutable</li>
+                    </ul>
+                    <p>👉 Si hay errores, el programa no funcionará.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>5. Pruebas y depuración (debugging)</h3>
+                    <p>Esta fase consiste en comprobar que el programa funciona correctamente.</p>
+                    <p><strong>🔍 Tipos de errores:</strong></p>
+                    <ul>
+                        <li>Errores de sintaxis → código mal escrito</li>
+                        <li>Errores lógicos → el programa funciona pero da resultados incorrectos</li>
+                        <li>Errores de ejecución → fallos durante la ejecución</li>
+                    </ul>
+                    <p>👉 Depurar significa encontrar y corregir estos errores.</p>
+                </section>
+
+                <section class="content-section">
+                    <h3>6. Mantenimiento y mejora</h3>
+                    <p>Una vez que el programa funciona, no termina el proceso.</p>
+                    <p>👉 Es necesario:</p>
+                    <ul>
+                        <li>Corregir errores futuros</li>
+                        <li>Añadir nuevas funciones</li>
+                        <li>Mejorar el rendimiento</li>
+                    </ul>
+                    <p>Esto se conoce como mantenimiento del software.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Resumen de las fases</h2>
+                    <div class="card-grid">
                         <div class="card">
-                            <h3>1. Análisis</h3>
-                            <p>¿Qué necesita el usuario? Se definen requisitos y objetivos.</p>
+                            <h3>Análisis</h3>
+                            <p>Entender el problema</p>
                         </div>
                         <div class="card">
-                            <h3>2. Diseño</h3>
-                            <p>¿Cómo lo solucionaremos? Se crea la arquitectura y algoritmos.</p>
+                            <h3>Diseño</h3>
+                            <p>Crear el algoritmo</p>
                         </div>
                         <div class="card">
-                            <h3>3. Codificación</h3>
-                            <p>¡A escribir código! Se implementa usando un lenguaje de programación.</p>
+                            <h3>Codificación</h3>
+                            <p>Escribir el código</p>
                         </div>
                         <div class="card">
-                            <h3>4. Pruebas</h3>
-                            <p>¿Funciona bien? Se detectan y corrigen errores.</p>
+                            <h3>Compilación</h3>
+                            <p>Traducir el programa</p>
                         </div>
                         <div class="card">
-                            <h3>5. Mantenimiento</h3>
-                            <p>¿Sigue funcionando? Se actualiza y mejora continuamente.</p>
+                            <h3>Pruebas</h3>
+                            <p>Detectar errores</p>
+                        </div>
+                        <div class="card">
+                            <h3>Mantenimiento</h3>
+                            <p>Mejorar el programa</p>
                         </div>
                     </div>
                 </section>
 
                 <section class="content-section">
-                    <h2>Ejemplo Práctico</h2>
-                    <p>Imaginemos que queremos crear una calculadora:</p>
+                    <h2>Ejemplo completo aplicado (visión global)</h2>
+                    <p>Vamos a ver todo el proceso junto:</p>
+                    <p><strong>Problema:</strong> Calcular si un número es par o impar.</p>
+
+                    <h3>Algoritmo</h3>
                     <div class="code-block">
-                        <pre><code>FASE 1: ANÁLISIS
-- Necesito sumar, restar, multiplicar y dividir
-- Debe ser fácil de usar
-- Funcionará en móvil y escritorio
+                        <pre><code>Inicio
+   Leer numero
+   Si numero % 2 == 0 Entonces
+      Escribir "Par"
+   Sino
+      Escribir "Impar"
+   FinSi
+Fin</code></pre>
+                    </div>
 
-FASE 2: DISEÑO
-- Interfaz con botones numéricos y operadores
-- Lógica: recibir input → procesar → mostrar resultado
+                    <h3>Código en Java</h3>
+                    <div class="code-block">
+                        <pre><code>import java.util.Scanner;
 
-FASE 3: CODIFICACIÓN
-- HTML para estructura
-- CSS para diseño
-- JavaScript para funcionalidad
+public class ParImpar {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
 
-FASE 4: PRUEBAS
-- Probar 2 + 2 = 4 ✓
-- Probar 10 / 0 = Error ✓
-- Probar operaciones largas ✓
+        System.out.print("Introduce un número: ");
+        int numero = sc.nextInt();
 
-FASE 5: MANTENIMIENTO
-- Corregir errores reportados
-- Añadir nuevas operaciones</code></pre>
+        if (numero % 2 == 0) {
+            System.out.println("Es par");
+        } else {
+            System.out.println("Es impar");
+        }
+    }
+}</code></pre>
+                    </div>
+                    <p>👉 Aquí puedes ver todas las fases aplicadas en un caso real.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Errores comunes al desarrollar un programa</h2>
+                    <div class="info-box warning">
+                        <ul>
+                            <li>❌ No analizar bien el problema</li>
+                            <li>❌ Programar sin algoritmo previo</li>
+                            <li>❌ No probar el programa</li>
+                            <li>❌ Ignorar errores pequeños</li>
+                            <li>❌ No documentar el código</li>
+                        </ul>
                     </div>
                 </section>
 
-                <div class="info-box">
-                    <div class="info-box-title">💡 Consejo</div>
-                    <p>No te saltes ninguna fase. Muchos errores en producción vienen de análisis incompletos.</p>
+                <section class="content-section">
+                    <h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+                    <h3>¿Cuáles son las fases para crear un programa?</h3>
+                    <p>Análisis, diseño, codificación, compilación, pruebas y mantenimiento.</p>
+
+                    <h3>¿Qué es lo más importante al programar?</h3>
+                    <p>Entender bien el problema y diseñar un buen algoritmo.</p>
+
+                    <h3>¿Se puede saltar alguna fase?</h3>
+                    <p>No es recomendable, ya que aumenta los errores.</p>
+
+                    <h3>¿Qué es depurar un programa?</h3>
+                    <p>Es encontrar y corregir errores en el código.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Conclusión</h2>
+                    <p>
+                        Las fases para la puesta a punto de un programa son esenciales para desarrollar
+                        software de calidad. Seguir este proceso te permite trabajar de forma ordenada,
+                        reducir errores y crear programas más eficientes.
+                    </p>
+                    <p>
+                        Dominar estas etapas te convertirá en un programador mucho más completo.
+                    </p>
+                </section>
+
+                <div class="ad-container">
+                    <div class="ad-label">Publicidad</div>
+                    <div class="ad-placeholder">Espacio (300x250)</div>
                 </div>
 
-                <section class="content-section">
-                    <h2>Error Común</h2>
-                    <div class="info-box warning">
-                        <div class="info-box-title">⚠️ Error</div>
-                        <p>Saltarse las fases de análisis y diseño para "ir más rápido" suele resultar en código que hay
-                            que reescribir.</p>
-                    </div>
-                </section>
+                <div
+                    style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
+                    <a href="subtema-algoritmo-concepto.html" class="btn btn-secondary">← Anterior</a>
+                    <a href="subtema-ides.html" class="btn btn-primary">Siguiente: IDEs →</a>
+                </div>
             </div>
-
-            <div class="ad-container">
-                <div class="ad-label">Publicidad</div>
-                <div class="ad-placeholder">Espacio (300x250)</div>
-            </div>
-
-            <div
-                style="display: flex; justify-content: space-between; margin-top: var(--spacing-2xl); flex-wrap: wrap; gap: var(--spacing-md);">
-                <a href="subtema-algoritmo-concepto.html" class="btn btn-secondary">← Anterior</a>
-                <a href="subtema-ides.html" class="btn btn-primary">Siguiente: IDEs →</a>
-            </div>
-        </div>
     </main>
 
     <footer class="footer">

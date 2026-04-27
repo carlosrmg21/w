@@ -82,109 +82,201 @@
             <!-- Content Body -->
             <div class="content-body">
                 <section class="content-section">
-                    <h2>¿Qué es un Lenguaje de Programación?</h2>
+                    <h2>Introducción</h2>
                     <p>
-                        Un <strong>lenguaje de programación</strong> es un sistema formal que permite escribir
-                        instrucciones que una computadora puede entender y ejecutar. Es como un idioma que nos
-                        permite comunicarnos con el ordenador para decirle qué hacer.
+                        Si alguna vez te has preguntado qué es un lenguaje de programación fácil de entender,
+                        estás en el lugar correcto.
                     </p>
                     <p>
-                        Los lenguajes de programación están formados por:
+                        Los lenguajes de programación son la base de toda la tecnología actual: desde las
+                        páginas web que visitas hasta las aplicaciones móviles o los videojuegos. Aprender
+                        este concepto es el primer paso para entender cómo funciona el mundo digital.
                     </p>
-                    <ul>
-                        <li><strong>Sintaxis</strong>: Conjunto de reglas que definen cómo escribir instrucciones
-                            válidas</li>
-                        <li><strong>Semántica</strong>: Significado de cada instrucción</li>
-                        <li><strong>Gramática</strong>: Estructura general del lenguaje</li>
-                    </ul>
+                    <p>
+                        En esta guía completa no solo verás la definición, sino también ejemplos, tipos,
+                        cómo funcionan internamente y conceptos clave como compiladores e intérpretes.
+                    </p>
                 </section>
 
                 <section class="content-section">
-                    <h2>¿Por Qué Existen Tantos Lenguajes?</h2>
+                    <h2>¿Qué es un lenguaje de programación?</h2>
                     <p>
-                        No existe un único lenguaje de programación porque cada uno está diseñado para
-                        resolver diferentes tipos de problemas. Algunos factores que influyen en la
-                        elección de un lenguaje:
+                        Un <strong>lenguaje de programación</strong> es un sistema de comunicación que permite
+                        a los humanos escribir instrucciones que un ordenador puede interpretar y ejecutar.
                     </p>
+                    <p>
+                        Un programa, por tanto, es un conjunto de instrucciones escritas en ese lenguaje.
+                    </p>
+                    <div class="info-box">
+                        <div class="info-box-title">💡 Ditelo así</div>
+                        <p>Es el idioma que usamos para decirle al ordenador qué hacer.</p>
+                    </div>
+                </section>
 
+                <section class="content-section">
+                    <h2>¿Por qué existen los lenguajes de programación?</h2>
+                    <p>
+                        Los ordenadores no entienden español, inglés ni ningún idioma humano. Solo entienden
+                        <strong>código binario (0 y 1)</strong>.
+                    </p>
+                    <p>
+                        Trabajar directamente en binario sería prácticamente imposible para una persona.
+                        Por eso existen los lenguajes de programación, que actúan como intermediarios.
+                    </p>
+                </section>
+
+                <section class="content-section">
+                    <h2>¿Para qué sirve la programación?</h2>
+                    <p>Si te preguntas para qué sirve la programación, aquí tienes sus usos principales:</p>
                     <div class="card-grid" style="margin-top: var(--spacing-lg);">
                         <div class="card">
-                            <h3>🎯 Propósito</h3>
-                            <p>Desarrollo web, aplicaciones móviles, ciencia de datos, sistemas embebidos...</p>
+                            <h3>🌐 Crear páginas web</h3>
                         </div>
                         <div class="card">
-                            <h3>⚡ Rendimiento</h3>
-                            <p>Algunos lenguajes son más rápidos que otros para ciertas tareas</p>
+                            <h3>📱 Desarrollar apps móviles</h3>
                         </div>
                         <div class="card">
-                            <h3>📖 Curva de Aprendizaje</h3>
-                            <p>Algunos son más fáciles de aprender que otros para principiantes</p>
+                            <h3>🎮 Programar videojuegos</h3>
+                        </div>
+                        <div class="card">
+                            <h3>🧠 Inteligencia artificial</h3>
+                        </div>
+                        <div class="card">
+                            <h3>📊 Análisis de datos</h3>
+                        </div>
+                        <div class="card">
+                            <h3>⚙️ Automatizar tareas</h3>
                         </div>
                     </div>
+                    <p style="margin-top: var(--spacing-lg);">
+                        <strong>En resumen:</strong> sirve para crear cualquier tipo de software.
+                    </p>
                 </section>
 
                 <section class="content-section">
-                    <h2>Ejemplos de Lenguajes Populares</h2>
-                    <p>A continuación te mostramos algunos de los lenguajes más utilizados actualmente:</p>
-
+                    <h2>Ejemplo de lenguaje de programación (Java)</h2>
                     <div class="code-block">
-                        <pre><code># Ejemplo en Python - Lenguaje versátil y fácil
-def saludar(nombre):
-    return f"Hola, {nombre}! Bienvenido a la programación."
-
-print(saludar("Estudiante"))</code></pre>
-                    </div>
-
-                    <div class="code-block">
-                        <pre><code>// Ejemplo en JavaScript - El lenguaje de la web
-function saludar(nombre) {
-    return `Hola, ${nombre}! Bienvenido a la programación.`;
-}
-
-console.log(saludar("Estudiante"));</code></pre>
-                    </div>
-
-                    <div class="code-block">
-                        <pre><code>// Ejemplo en Java - Orientado a objetos
-public class Saludo {
+                        <pre><code>public class HolaMundo {
     public static void main(String[] args) {
-        String nombre = "Estudiante";
-        System.out.println("Hola, " + nombre + "! Bienvenido a la programación.");
+        System.out.println("Hola, mundo");
     }
 }</code></pre>
                     </div>
+                    <h3>Explicación</h3>
+                    <ul>
+                        <li><strong>class</strong> → define la estructura del programa</li>
+                        <li><strong>main</strong> → punto de inicio</li>
+                        <li><strong>System.out.println()</strong> → imprime texto</li>
+                    </ul>
+                    <p>👉 Este programa muestra un mensaje en pantalla.</p>
                 </section>
 
-                <div class="info-box">
-                    <div class="info-box-title">💡 Consejo</div>
-                    <p>Para principiantes, recomendamos empezar con <strong>Python</strong> o
-                        <strong>JavaScript</strong>
-                        porque tienen una sintaxis clara y hay muchos recursos disponibles para aprender.
-                    </p>
-                </div>
+                <section class="content-section">
+                    <h2>Ejemplo en Python (más sencillo)</h2>
+                    <div class="code-block">
+                        <pre><code>print("Hola, mundo")</code></pre>
+                    </div>
+                    <p>👉 Aquí puedes ver un ejemplo de lenguaje de programación fácil, donde la sintaxis es mucho más
+                        simple.</p>
+                </section>
 
                 <section class="content-section">
-                    <h2>Error Común</h2>
+                    <h2>¿Cómo funciona un lenguaje de programación?</h2>
+                    <p>El proceso completo es más profundo de lo que parece:</p>
+                    <ol>
+                        <li><strong>Escribes código fuente</strong></li>
+                        <li><strong>Ese código se traduce (compilador o intérprete)</strong></li>
+                        <li><strong>Se ejecuta en la máquina</strong></li>
+                    </ol>
+                    <p>Aquí es donde entran dos conceptos clave para la comprensión:</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Compilador e intérprete: diferencias clave</h2>
+
+                    <h3>🔧 ¿Qué es un compilador?</h3>
+                    <p>Un compilador traduce todo el programa de una sola vez a lenguaje máquina antes de ejecutarlo.
+                    </p>
+                    <p><strong>👉 Ejemplo:</strong> Java, C++</p>
+                    <h4>Ventajas:</h4>
+                    <ul>
+                        <li>Mayor velocidad de ejecución</li>
+                        <li>Detecta errores antes de ejecutar</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-xl);">⚡ ¿Qué es un intérprete?</h3>
+                    <p>Un intérprete traduce y ejecuta el código línea por línea.</p>
+                    <p><strong>👉 Ejemplo:</strong> Python, JavaScript</p>
+                    <h4>Ventajas:</h4>
+                    <ul>
+                        <li>Más fácil de usar</li>
+                        <li>Ideal para principiantes</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>Tipos de lenguajes de programación (visión general)</h2>
+                    <p>Aunque lo verás más adelante en profundidad, existen varias clasificaciones:</p>
+                    <ul>
+                        <li>Según cercanía a la máquina</li>
+                        <li>Según forma de ejecución</li>
+                        <li>Según paradigma (forma de programar)</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>Características de un buen lenguaje de programación</h2>
+                    <p>Un lenguaje de programación suele tener:</p>
+                    <ul>
+                        <li><strong>Sintaxis clara</strong> → reglas bien definidas</li>
+                        <li><strong>Precisión</strong> → no admite ambigüedad</li>
+                        <li><strong>Estructura lógica</strong> → facilita organizar el código</li>
+                        <li><strong>Portabilidad</strong> → funciona en distintos sistemas</li>
+                    </ul>
+                </section>
+
+                <section class="content-section">
+                    <h2>Errores comunes al aprender programación</h2>
                     <div class="info-box warning">
-                        <div class="info-box-title">⚠️ Error Frecuente</div>
-                        <p>Many beginners try to learn multiple languages at the same time without mastering any of
-                            them.
-                            This leads to confusion and frustration.</p>
-                        <p><strong>Solución:</strong> Choose ONE language and stick with it until you have a solid
-                            foundation.
-                            Then you can explore others.</p>
+                        <ul>
+                            <li>Pensar que todos los lenguajes son iguales</li>
+                            <li>Centrarse solo en teoría sin practicar</li>
+                            <li>No entender cómo se ejecuta el código</li>
+                            <li>Memorizar en lugar de comprender</li>
+                        </ul>
                     </div>
                 </section>
 
                 <section class="content-section">
-                    <h2>Buenas Prácticas</h2>
+                    <h2>❓ Preguntas frecuentes (FAQ)</h2>
+
+                    <h3>¿Qué es un lenguaje de programación fácil?</h3>
+                    <p>Lenguajes como Python son considerados fáciles por su sintaxis simple.</p>
+
+                    <h3>¿Cuál es el mejor lenguaje de programación para empezar?</h3>
+                    <p>Depende del objetivo, pero los más recomendados son:</p>
                     <ul>
-                        <li><strong>📚 Estudia un lenguaje a la vez</strong> — No intentes aprender varios
-                            simultáneamente</li>
-                        <li><strong>💻 Practica diariamente</strong> — La programación se aprende haciendo</li>
-                        <li><strong>🔍 Lee código de otros</strong> — Aprende de programadores experimentados</li>
-                        <li><strong>📝 Documenta tu código</strong> — Usa comentarios para explicar tu lógica</li>
+                        <li>Python</li>
+                        <li>Java</li>
+                        <li>JavaScript</li>
                     </ul>
+
+                    <h3>¿Cuántos lenguajes de programación existen?</h3>
+                    <p>Hay cientos, pero solo unos pocos son ampliamente utilizados.</p>
+
+                    <h3>¿Se puede aprender programación sin experiencia?</h3>
+                    <p>Sí, desde cero. Lo importante es practicar y entender los conceptos básicos.</p>
+                </section>
+
+                <section class="content-section">
+                    <h2>Conclusión</h2>
+                    <p>
+                        Los lenguajes de programación son la herramienta fundamental para crear tecnología.
+                        Permiten transformar ideas en software y conectar el pensamiento humano con las máquinas.
+                    </p>
+                    <p>
+                        Entender bien este concepto es clave, ya que todos los temas posteriores dependen de él.
+                    </p>
                 </section>
             </div>
 
